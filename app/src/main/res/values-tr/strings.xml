@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Pizza</string>
+    <string name="pizza_baslik">Etli Peynirli</string>
+    <string name="peynir_yazisi">Peynir</string>
+    <string name="sosis_yazisi">Sosis</string>
+    <string name="zeytin_yazisi">Zeytin</string>
+    <string name="biber_yazisi">Biber</string>
+    <string name="teslimat_suresi">20 Dk</string>
+    <string name="teslimat">Teslimat</string>
+    <string name="pizza_aciklamasi">Et sevenler,pizzanızla tanışmaya hazır olun</string>
+    <string name="fiyat">200 TL</string>
+        <string name="sepete_ekleme">Sepete Ekle</string>
+
+
+
+</resources>

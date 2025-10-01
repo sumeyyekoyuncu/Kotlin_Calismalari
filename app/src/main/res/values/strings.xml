@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Pizza</string>
+    <string name="pizza_baslik">Beef Cheese</string>
+    <string name="peynir_yazisi">Cheese</string>
+    <string name="sosis_yazisi">Sausage</string>
+    <string name="zeytin_yazisi">Olive</string>
+    <string name="biber_yazisi">Pepper</string>
+    <string name="teslimat_suresi">20 mins</string>
+    <string name="teslimat">Delivery</string>
+    <string name="pizza_aciklamasi">Meat Lover , get ready to meet your pizza</string>
+    <string name="fiyat">$5,98</string>
+        <string name="sepete_ekleme">ADD TO CART</string>
+
+
+
+</resources>
